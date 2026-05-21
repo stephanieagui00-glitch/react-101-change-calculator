@@ -1,1 +1,91 @@
-/* Add your custom css here */
+
+body {
+ background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+  font-family: "Betania Patmos", cursive;
+  font-weight: 400;
+  font-style: normal;
+    color: var(--mb2-pb-textcolor);
+    font-weight: var(--mb2-pb-fwgeneral);
+    font-size: 1rem;
+    line-height: var(--mb2-pb-lhgeneral);
+    font-optical-sizing: auto;
+}
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00D4FF;
+}
+.form-group {
+  margin-bottom: 15px;
+}
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: white;
+
+}
+#amountDue {
+  background-color: #007BFF ;
+  color: white;
+} 
+#amountReceived {
+  background-color: #007BFF ;
+  color: white;
+}   
+.panel-heading{
+  background-color: #007BFF;
+  color: white;
+  padding: 10px;
+  border-radius: 5px 5px 0 0;
+}
+.col-md-4 {
+  background-color: #01B2E9;
+  padding: 20px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;  
+}
+.button {
+  background-color: #007BFF;
+  color: #01B2E9;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.button:hover {
+  background-color: #0056b3;
+}
+.alert {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 5px;
+}
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+.alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+.panel-footer {
+  background-color: #01B2E9;
+  padding: 5px;
+  border-radius: 5px 5px;
+}
+.panel-body {
+  font-weight: bold;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 10px;
+  background-color: #007BFF;
+  color: white;
+  border-radius: 10px;
+}
